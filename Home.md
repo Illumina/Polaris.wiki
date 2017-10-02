@@ -11,7 +11,6 @@ variant sources, and methods behind the Polaris variant calls described in the
 - [Sequencing panels](#sequencing-panels)
 - [Input sources](#input-sources)
 - [Methods](#methods)
-- [Polaris in BaseSpace][5]
 - [Usage](#usage)
 - [Contact](#contact)
 
