@@ -5,6 +5,8 @@
 - [HiSeqX data (Polaris 1)](#hiseqx-data-polaris-1)
 - [Related datasets](#related-datasets)
     - [Platinum Genomes](#platinum-genomes)
+        - [HiSeq2000](#hiseq2000)
+        - [HiSeqX](#hiseqx)
 - [Footnotes](#footnotes)
 - [References](#references)
 
