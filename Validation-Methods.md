@@ -4,8 +4,12 @@
 - [Summary](#summary)
 - [Population validation methods](#population-validation-methods)
     - [Hardy Weinberg equilibrium](#hardy-weinberg-equilibrium)
+        - [Populations for HWE assessment](#populations-for-hwe-assessment)
+        - [Hardy Weinberg performance graphics](#hardy-weinberg-performance-graphics)
 - [Mendelian validation methods](#mendelian-validation-methods)
     - [Pedigree consistency](#pedigree-consistency)
+        - [Un-assessable loci](#un-assessable-loci)
+        - [Special considerations for CNVs](#special-considerations-for-cnvs)
 - [References](#references)
 
 
