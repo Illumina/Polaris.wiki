@@ -1,8 +1,10 @@
 [TOC]: #
 
 # Table of Contents
-- [Breakpoint-resolved structural variant calls](#breakpoint-resolved-structural-variant-calls)
+- [Breakpoint-resolved calls](#breakpoint-resolved-calls)
     - [paragraph](#paragraph)
+    - [grmpy](#grmpy)
+#paragraph)
         - [Breakpoint graph alignment](#breakpoint-graph-alignment)
         - [SV joint genotyping](#sv-joint-genotyping)
 - [Breakpoint-resolved calls](#breakpoint-resolved-calls)
