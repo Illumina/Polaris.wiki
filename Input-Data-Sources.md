@@ -4,8 +4,14 @@
 - [Summary](#summary)
 - [Structural and copy number variant inputs](#structural-and-copy-number-variant-inputs)
     - [Private SV / CNV inputs](#private-sv--cnv-inputs)
+        - [PG-pop](#pg-pop)
+        - [Pop-Manta](#pop-manta)
     - [Public SV / CNV inputs](#public-sv--cnv-inputs)
+        - [PopIns Icelandic insertions](#popins-icelandic-insertions)
+        - [Parliament insertions](#parliament-insertions)
 - [References](#references)
+- [References](#references)
+ences)
 
 
 ## Summary
