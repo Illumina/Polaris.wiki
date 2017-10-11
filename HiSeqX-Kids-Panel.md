@@ -10,7 +10,7 @@
 
 ## Summary
 
-51 children of couples included in the [Polaris 1 Diversity Panel][1].
+51 children of couples included in the [Polaris 1 Diversity Panel][1.1].
 In combination with their parents in the diversity panel, this dataset
 provides 51 trios for trio concordance analyses.
 
@@ -22,7 +22,7 @@ BaseSpace (pending)
 
 ## Sample information
 
-[CSV format][3]
+[CSV format][3.1]
 
 | Sample ID | Family ID | Sex | Population | Superpopulation | Repository | Affected |  References  |                                         Link                                         |
 |:---------:|:---------:|:---:|:----------:|:---------------:|:----------:|:--------:|:------------:|:------------------------------------------------------------------------------------:|
@@ -82,9 +82,8 @@ BaseSpace (pending)
 
 1. <a name="Phase3"></a>The 1000 Genomes Project Consortium (2015) A
    global reference for human genetic variation. *Nature* 526:68-74.
-   [doi:10.1038/nature15393][4]
+   [doi:10.1038/nature15393][4.1]
 
-[1]: HiSeqX-Diversity-Panel
-[2]: ENA/link
-[3]: CSV/format/link
-[4]: http://www.nature.com/nature/journal/v526/n7571/full/nature15393.html
+[1.1]: HiSeqX-Diversity-Panel
+[3.1]: ../tree/blob/master/panels/polaris-1/kids_panel.coriell.csv
+[4.1]: http://www.nature.com/nature/journal/v526/n7571/full/nature15393.html
