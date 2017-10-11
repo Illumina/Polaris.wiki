@@ -15,7 +15,7 @@ mutations for the following diseases:
 | Disease                                                                | Gene           | Abbreviation | # samples |
 |:-----------------------------------------------------------------------|:---------------|:-------------|----------:|
 | [Fragile X syndrome][1.1.1]                                            | [FMR1][1.1.2]  | FXS          |        57 |
-| [Freidreich ataxia 1][1.2.1]                                           | [FXN][1.2.2]   | FRDA         |        24 |
+| [Freidreich ataxia 1][1.2.1]                                           | [FXN][1.2.2]   | FRDA         |        25 |
 | [Myotonic dystrophy 1][1.3.1]                                          | [DMPK][1.3.2]  | DM1          |        17 |
 | [Huntington's disease][1.5.1]                                          | [HTT][1.5.2]   | HD           |        14 |
 | [Spinocerebellar ataxia 1][1.6.1]                                      | [ATXN][1.6.2]  | SCA1         |         3 |
@@ -129,6 +129,7 @@ The samples in the repeat expansion panel can only be granted access on request.
 |  NA16205  |   1915    |  M  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |                  NA                  | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA16205) |
 |  NA16207  |    NA     |  F  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |           [1](#Greene2007)           | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA16207) |
 |  NA16209  |   1916    |  F  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |   [1](#Greene2007);[7](#Punga2010)   | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA16209) |
+|  NA16210  |   1917    |  M  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |                  NA                  | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=GM16210) |
 |  NA16212  |   1917    |  F  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |                  NA                  | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA16212) |
 |  NA16213  |   1918    |  M  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |                  NA                  | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA16213) |
 |  NA16214  |   1919    |  M  |      NA      |       NA        |   NIGMS    |        [FRDA][1.2.1];[FXN][1.2.2]         |                  NA                  | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA16214) |
