@@ -5,6 +5,7 @@
 - [HiSeqX data](#hiseqx-data)
 - [Related datasets](#related-datasets)
     - [Platinum Genomes](#platinum-genomes)
+        - [HiSeq2000](#hiseq2000)
 latinum-genomes)
         - [HiSeq2000](#hiseq2000)
         - [HiSeqX](#hiseqx)
