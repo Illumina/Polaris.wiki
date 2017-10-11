@@ -9,8 +9,9 @@
 
 ## Summary
 
-150 samples selected from the [International Genome Sample Resource][1.1]
-(formerly the 1000 Genomes Project) based on population diversity.
+150 samples selected from the
+[International Genome Sample Resource][1.1] (formerly the 1000 Genomes
+Project) based on population diversity.
 
 ## Links
 
