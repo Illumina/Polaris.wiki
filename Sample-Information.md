@@ -2,9 +2,10 @@
 
 # Table of Contents
 - [General Information](#general-information)
-- [HiSeqX data (Polaris 1)](#hiseqx-data-polaris-1)
+- [HiSeqX data](#hiseqx-data)
 - [Related datasets](#related-datasets)
     - [Platinum Genomes](#platinum-genomes)
+latinum-genomes)
         - [HiSeq2000](#hiseq2000)
         - [HiSeqX](#hiseqx)
 - [Footnotes](#footnotes)
