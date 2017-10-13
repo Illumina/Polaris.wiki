@@ -4,7 +4,7 @@
 - [Breakpoint-resolved structural variant calls](#breakpoint-resolved-structural-variant-calls)
     - [paragraph](#paragraph)
     - [grmpy](#grmpy)
-ent](#breakpoint-graph-alignment)
+(#breakpoint-graph-alignment)
         - [SV joint genotyping](#sv-joint-genotyping)
 - [Breakpoint-resolved calls](#breakpoint-resolved-calls)
     - [paragraph](#paragraph)
