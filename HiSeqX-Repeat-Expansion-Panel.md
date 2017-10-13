@@ -4,6 +4,7 @@
 - [Summary](#summary)
 - [Links](#links)
 - [Sample information](#sample-information)
+- [Footnotes](#footnotes)
 - [References](#references)
 
 
@@ -12,21 +13,20 @@
 120 samples obtained from Coriell with orthogonally validated pathogenic
 mutations for the following diseases:
 
-| Disease                                                                | Gene           | Abbreviation | # samples |
-|:-----------------------------------------------------------------------|:---------------|:-------------|----------:|
-| [Fragile X syndrome][1.1.1]                                            | [FMR1][1.1.2]  | FXS          |        57 |
-| [Freidreich ataxia 1][1.2.1]                                           | [FXN][1.2.2]   | FRDA         |        25 |
-| [Myotonic dystrophy 1][1.3.1]                                          | [DMPK][1.3.2]  | DM1          |        17 |
-| [Huntington's disease][1.5.1]                                          | [HTT][1.5.2]   | HD           |        14 |
-| [Spinocerebellar ataxia 1][1.6.1]                                      | [ATXN][1.6.2]  | SCA1         |         3 |
-| [Dentatorubral-pallidoluysian atrophy][1.7.1]                          | [ATN1][1.7.2]  | DRPLA        |         2 |
-| [Machado-Joseph disease / Spinocerebellar ataxia 3][1.8.1]             | [ATXN3][1.8.2] | MJD / SCA3   |         1 |
-| [Kennedy disease / X-linked spinal and bulbar muscular atrophy][1.9.1] | [AR][1.9.2]    | KD / SBMA    |         1 |
-|                                                                        | [MTHFR][1.4.1] |              |        1* |
+| Disease                                                                | Gene           | Abbreviation |               # samples |
+|:-----------------------------------------------------------------------|:---------------|:-------------|------------------------:|
+| [Fragile X syndrome][1.1.1]                                            | [FMR1][1.1.2]  | FXS          |                      57 |
+| [Friedreich's ataxia 1][1.2.1]                                           | [FXN][1.2.2]   | FRDA         |                      25 |
+| [Myotonic dystrophy 1][1.3.1]                                          | [DMPK][1.3.2]  | DM1          |                      17 |
+| [Huntington's disease][1.5.1]                                          | [HTT][1.5.2]   | HD           |                      14 |
+| [Spinocerebellar ataxia 1][1.6.1]                                      | [ATXN][1.6.2]  | SCA1         |                       3 |
+| [Dentatorubral-pallidoluysian atrophy][1.7.1]                          | [ATN1][1.7.2]  | DRPLA        |                       2 |
+| [Machado-Joseph disease / Spinocerebellar ataxia 3][1.8.1]             | [ATXN3][1.8.2] | MJD / SCA3   |                       1 |
+| [Kennedy disease / X-linked spinal and bulbar muscular atrophy][1.9.1] | [AR][1.9.2]    | KD / SBMA    |                       1 |
+|                                                                        | [MTHFR][1.4.1] |              | 1<sup>[*](#foot1)</sup> |
 
-\* The sample with the MTHFR mutation (NA03756) is also affected with DM1
-
-The samples in the repeat expansion panel can only be granted access on request.
+Approval to access these samples is subject to approval from the Data Access
+Committee.
 
 ## Links
 
@@ -158,6 +158,12 @@ The samples in the repeat expansion panel can only be granted access on request.
 |  NA20244  |    NA     |  M  |      NA      |       NA        |   NIGMS    |        [FXS][1.1.1];[FMR1][1.1.2]         |           [9](#Wilson2008)           | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA20244) |
 |  NA23300  |    NA     |  M  |      NA      |       NA        |   NIGMS    |        [DM1][1.3.1];[DMPK][1.3.2]         |           [3](#Kalman2013)           | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA23300) |
 |  NA06151  |    936    |  M  |  PORTUGUESE  |       NA        |   NIGMS    |    [MJD  / SCA3][1.8.1];[ATXN3][1.8.2]    |                  NA                  | [link](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=NA06151) |
+
+## Footnotes
+
+<a name="foot1"></a>\* The sample with the MTHFR mutation (NA03756) is also
+affected with DM1
+
 
 ## References
 
