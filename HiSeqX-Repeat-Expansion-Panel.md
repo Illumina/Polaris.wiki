@@ -207,7 +207,7 @@ The samples in the repeat expansion panel can only be granted access on request.
 [1.8.2]: https://www.omim.org/entry/607047
 [1.9.1]: https://www.omim.org/entry/313200
 [1.9.2]: https://www.omim.org/entry/313700
-[2.1]: https://www.ebi.ac.uk/ega/datasets/EGAD00001003562
+[2.1]: https://ega-archive.org/datasets/EGAD00001003562
 [3.1]: ../tree/master/panels/polaris-1/repeat_expansion_panel.coriell.csv
 
 [4.3699699]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3699699/
