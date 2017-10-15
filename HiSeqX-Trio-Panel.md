@@ -6,6 +6,13 @@
 - [Sample information](#sample-information)
 - [References](#references)
 
+
+- [Summary](#summary)
+- [Links](#links)
+- [Sample information](#sample-information)
+- [References](#references)
+
+
 ## Summary
 
 51 children whose parents were sequenced as part of the
