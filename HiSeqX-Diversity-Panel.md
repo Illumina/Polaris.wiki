@@ -1,4 +1,4 @@
-[TOC]: #
+[TOC]:#
 
 # Table of Contents
 - [Summary](#summary)
@@ -9,9 +9,8 @@
 
 ## Summary
 
-150 samples selected from the
-[International Genome Sample Resource][1.1] (formerly the 1000 Genomes
-Project) based on population diversity.
+150 samples selected from the [International Genome Sample Resource][1.1]
+(formerly the 1000 Genomes Project) based on population diversity.
 
 ## Links
 
@@ -178,12 +177,12 @@ BaseSpace (pending)
 
 ## References
 
-1. <a name="Phase3"></a>The 1000 Genomes Project Consortium (2015) A
-   global reference for human genetic variation. *Nature* 526:68-74.
+1. <a name="Phase3"></a>The 1000 Genomes Project Consortium (2015) A global
+   reference for human genetic variation. *Nature* 526:68-74.
    [doi:10.1038/nature15393][4.1]
-1. <a name="GRCh38"></a>Zheng-Bradley, et al (2017) Alignment of 1000
-   Genomes Project reads to reference assembly GRCh38. *Gigascience*
-   6(7):1-8. [doi:10.1093/gigascience/gix038][4.2]
+2. <a name="GRCh38"></a>Zheng-Bradley, et al (2017) Alignment of 1000 Genomes
+   Project reads to reference assembly GRCh38. *Gigascience* 6(7):1-8.
+   [doi:10.1093/gigascience/gix038][4.2]
 
 
 [1.1]: http://www.internationalgenome.org/
