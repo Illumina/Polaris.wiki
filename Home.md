@@ -11,6 +11,7 @@ variant sources, and methods behind the Polaris variant calls described in the
 - [Sequencing panels](#sequencing-panels)
 - [Input sources](#input-sources)
 - [Methods](#methods)
+- [Polaris in BaseSpace][5]
 - [Usage](#usage)
 - [Contact](#contact)
 
@@ -83,4 +84,5 @@ Please [open an issue][6.1] to provide feedback or ask questions.
 [3.1]: Input-Data-Sources
 [4.1]: Joint-Genotyping-Methods
 [4.2]: Validation-Methods
+[5]: Polaris-In-BaseSpace
 [6.1]: ../issues

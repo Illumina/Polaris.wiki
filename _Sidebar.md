@@ -14,6 +14,8 @@
 * [Joint genotyping methods][3.1]
 * [Validation methods][3.2]
 
+## [Polaris in BaseSpace][5]
+
 ## [Input Data Sources][4]
 
 [1]: Home
@@ -26,3 +28,4 @@
 [3.1]: Joint-Genotyping-Methods
 [3.2]: Validation-Methods
 [4]: Input-Data-Sources
+[5]: Polaris-In-BaseSpace
