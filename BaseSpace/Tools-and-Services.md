@@ -26,7 +26,7 @@ The 2 main tools to use with this Polaris project are:
 [Hail](https://hail.is/) is an open-source, scalable framework for exploring and analyzing genomic data.  
 We replicated the data for Hail to work: The _Hail_ appResult is a conversion of the generic _GVCF Genotyper_ appResult to Hail's VDS format.
 
-Hail's big feature is its ability to [manipulate and query a genetic dataset via its comprehensive query language](https://hail.is/docs/stable/tutorials/hail-overview.html).  
+Hail's big feature is its ability to manipulate and query a genetic dataset via its [comprehensive query language](https://hail.is/docs/stable/tutorials/hail-overview.html).  
 Although it requires Java and Spark to be installed, these give Hail the ability to run in parallel on any number of cores and machines (as opposed to bcftools, which is faster on a single core, but will hardly take advantage of more than 1 or 2 cores).
 
 [This tutorial](How-to-query-multi-sample-VCF-data-with-Hail) describes how to query the Polaris 1 Diversity Panel data with Hail.
