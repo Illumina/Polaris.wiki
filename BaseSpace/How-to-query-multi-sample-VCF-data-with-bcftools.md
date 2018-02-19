@@ -10,7 +10,7 @@ We are setting up an Amazon instance located in the same region as the data for 
 
 - Launch an Amazon EC2 instance in the Frankfurt region (a.k.a. eu-central-1)
   - The size depends on the queries you will do. BCFtools is very nice with resources, and you shouldn't need a huge machine. For multiple large queries using all the data, it is best if the whole file fits in RAM.
-    The small query of our example can run on a modest machine: (TODO: point to smaller amazon instance, as this one is not really "modest")
+    Here is our usual amazon instance (although the small query of our example can run on a much smaller instance)
     - AMI: Ubuntu Server 16.04 LTS
     - Instance size: r3.2xlarge (8vCPU, 61GB RAM, 160GB SSD, $0.665/hour)
     - Root disk space: 100GB
