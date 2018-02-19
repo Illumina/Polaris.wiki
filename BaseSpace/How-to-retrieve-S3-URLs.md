@@ -32,21 +32,23 @@ The details are slightly different for Internet Explorer, Chrome and Firefox.
 
 Here's a function you can paste into your .bashrc file to make life a bit easier - type bs2s3 file_list and it will return the S3 links for the files in file_list.
 ```
-function bs2s3()
-{
-    for arg in "$@"
-    do
-        if [ ! -e "$arg" ]; then
-            echo "$arg: file not found"
-        else
-            s3path="${arg%/*}/../Files.metadata/${arg##*/}/Content/Url"
-            if [ ! -e "$s3path" ]; then
-                echo "$arg: file found, but could not obtain s3 link (is this a BaseMount file?)"
-            else
-                echo "$arg:"
-                cat "$s3path"
-            fi
-        fi
-    done
-}
+function bs2s3()                                                                                                                                                                                                            
+{                                                                                                                                                                                                                           
+    for arg in "$@"                                                                                                                                                                                                         
+    do                                                                                                                                                                                                                      
+        if [ ! -e "$arg" ]; then                                                                                                                                                                                            
+            echo "$arg: file not found"                                                                                                                                                                                     
+        else                                                                                                                                                                                                                
+            p1=$(dirname "$arg")                                                                                                                                                                                            
+            p2=$(basename "$arg")                                                                                                                                                                                           
+            s3path="${p1}/../Files.metadata/${p2}/Content/Url"                                                                                                                                                              
+            if [ ! -e "$s3path" ]; then                                                                                                                                                                                     
+                echo "$arg: found, but could not obtain s3 link (is this a BaseMount file?)"                                                                                                                                
+            else                                                                                                                                                                                                            
+                echo "$arg:"                                                                                                                                                                                                
+                cat "$s3path"                                                                                                                                                                                               
+            fi                                                                                                                                                                                                              
+        fi                                                                                                                                                                                                                  
+    done                                                                                                                                                                                                                    
+} 
 ```
