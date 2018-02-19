@@ -1,18 +1,18 @@
 [TOC]: #
 
 # Table of Contents
+- [Small variants](#small-variants)
 - [Breakpoint-resolved structural variant calls](#breakpoint-resolved-structural-variant-calls)
     - [paragraph](#paragraph)
-    - [grmpy](#grmpy)
-(#breakpoint-graph-alignment)
+        - [Breakpoint graph alignment](#breakpoint-graph-alignment)
         - [SV joint genotyping](#sv-joint-genotyping)
-- [Breakpoint-resolved calls](#breakpoint-resolved-calls)
-    - [paragraph](#paragraph)
-    - [grmpy](#grmpy)
 
-- [Breakpoint-resolved structural variant calls](#breakpoint-resolved-structural-variant-calls)
-    - [paragraph](#paragraph)
 
+## Small variants
+
+We have created a merged polaris dataset with
+[`gvcfgenotyper`][0.1], a prototype for
+merging/genotyping samples from GVCF.
 
 ## Breakpoint-resolved structural variant calls
 
@@ -29,9 +29,10 @@ variants or other complex genomic variants. Variants can be specified either in
 a JSON or &mdash; through a helper script &mdash; a VCF file. Specifications for
 the variant model JSON format are described [here][1.1.1].
 
-`paragraph` outputs a JSON , which provides the coverage for each node, edge, and
-path in the variant graph, and optionally provides all the alignments that were
-realigned to the graph with additional, graph-specific, alignment information.
+`paragraph` outputs a JSON , which provides the coverage for each node, edge,
+and path in the variant graph, and optionally provides all the alignments that
+were realigned to the graph with additional, graph-specific, alignment
+information.
 
 #### SV joint genotyping
 
@@ -42,5 +43,6 @@ file of genotypes for each sample at each breakpoint or variant in the variant
 model.
 
 
-[1.1]: link/to/paragraph
-[1.1.1]: link/to/input_json_specification
+[0.1]: https://github.com/illumina/gvcfgenotyper
+[1.1]: https://github.com/Illumina/paragraph
+[1.1.1]: https://github.com/Illumina/paragraph/blob/master/share/schema/input_schema.json

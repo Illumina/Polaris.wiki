@@ -8,24 +8,6 @@
         - [Hardy Weinberg performance graphics](#hardy-weinberg-performance-graphics)
 - [Mendelian validation methods](#mendelian-validation-methods)
     - [Pedigree consistency](#pedigree-consistency)
-        - ["Unassessable" loci](#unassessable-loci)
-        - [Special considerations for CNVs](#special-considerations-for-cnvs)
-- [References](#references)
-ormance-graphics)
-- [Mendelian validation methods](#mendelian-validation-methods)
-    - [Pedigree consistency](#pedigree-consistency)
-        - ["Unassessable" loci](#unassessable-loci)
-        - [Special considerations for CNVs](#special-considerations-for-cnvs)
-- [References](#references)
-ormance-graphics)
-- [Mendelian validation methods](#mendelian-validation-methods)
-    - [Pedigree consistency](#pedigree-consistency)
-        - ["Unassessable" loci](#unassessable-loci)
-        - [Special considerations for CNVs](#special-considerations-for-cnvs)
-- [References](#references)
-ormance-graphics)
-- [Mendelian validation methods](#mendelian-validation-methods)
-    - [Pedigree consistency](#pedigree-consistency)
         - [Un-assessable loci](#un-assessable-loci)
         - [Special considerations for CNVs](#special-considerations-for-cnvs)
 - [References](#references)
@@ -50,9 +32,9 @@ variants.
 ### Hardy Weinberg equilibrium
 
 Common variants are assessed for [Hardy Weinberg Equilibrium (HWE)][2.1.1] using
-Fischer's exact test<sup>[2](#Wiggington2005)</sup> or a chi-squared test. We assume
-that common variants are not subject to the typical factors expected to perturb
-HWE, including:
+Fischer's exact test<sup>[2](#Wiggington2005)</sup> or a chi-squared test. We
+assume that common variants are not subject to the typical factors expected to
+perturb HWE, including:
 
 * **Selection**: we assume common variants are not under selective pressure.
 * **Genetic drift**: we similarly assume that sufficiently common mutations are

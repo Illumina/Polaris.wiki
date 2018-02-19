@@ -17,7 +17,7 @@ Project) based on population diversity.
 
 [ENA][2.1]
 
-BaseSpace (pending)
+[BaseSpace][2.2]
 
 ## Sample information
 
@@ -188,6 +188,7 @@ BaseSpace (pending)
 
 [1.1]: http://www.internationalgenome.org/
 [2.1]: https://www.ebi.ac.uk/ena/data/view/PRJEB20654
+[2.2]: https://euc1.sh.basespace.illumina.com/projects/2265263
 [3.1]: ../tree/master/panels/polaris-1/pgx_panel.coriell.csv
 [4.1]: http://www.nature.com/nature/journal/v526/n7571/full/nature15393.html
 [4.2]: https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/gix038

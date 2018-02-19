@@ -26,4 +26,5 @@ Launch IGV and (also see image below):
 5. If needed: Select a region small enough for IGV to show the variants (try gene "BEST2")
 6. If needed: Set the reference genome to "Human hg19"
 
-[[/images/IGV-load-from-URL.png]]
+![Load IGV from URL](images/IGV-load-from-URL.png)
+

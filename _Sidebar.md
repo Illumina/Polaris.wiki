@@ -9,14 +9,14 @@
   * [Repeat Expansion Panel][2.4]
 * [Population key][2.5]
 
+## [Polaris in BaseSpace][3]
+
 ## Methods
 
-* [Joint genotyping methods][3.1]
-* [Validation methods][3.2]
+* [Joint genotyping methods][4.1]
+* [Validation methods][4.2]
 
-## [Polaris in BaseSpace][5]
-
-## [Input Data Sources][4]
+## [Input Data Sources][5]
 
 [1]: Home
 [2]: Sample-Information
@@ -25,7 +25,7 @@
 [2.3]: HiSeqX-Trio-Panel
 [2.4]: HiSeqX-Repeat-Expansion-Panel
 [2.5]: Population-Key
-[3.1]: Joint-Genotyping-Methods
-[3.2]: Validation-Methods
-[4]: Input-Data-Sources
-[5]: Polaris-In-BaseSpace
+[3]: Polaris-In-BaseSpace
+[4.1]: Joint-Genotyping-Methods
+[4.2]: Validation-Methods
+[5]: Input-Data-Sources

@@ -39,9 +39,11 @@ function bs2s3()
         if [ ! -e "$arg" ]; then
             echo "$arg: file not found"
         else
-            s3path="${arg%/*}/../Files.metadata/${arg##*/}/Content/Url"
+            p1=$(dirname "$arg")
+            p2=$(basename "$arg")
+            s3path="${p1}/../Files.metadata/${p2}/Content/Url"
             if [ ! -e "$s3path" ]; then
-                echo "$arg: file found, but could not obtain s3 link (is this a BaseMount file?)"
+                echo "$arg: found, but could not obtain s3 link (is this a BaseMount file?)"
             else
                 echo "$arg:"
                 cat "$s3path"

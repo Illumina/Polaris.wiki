@@ -8,13 +8,8 @@
         - [Pop-Manta](#pop-manta)
     - [Public SV / CNV inputs](#public-sv--cnv-inputs)
         - [PopIns Icelandic insertions](#popins-icelandic-insertions)
-- [References](#references)
-V inputs](#public-sv--cnv-inputs)
-        - [PopIns Icelandic insertions](#popins-icelandic-insertions)
         - [Parliament insertions](#parliament-insertions)
 - [References](#references)
-- [References](#references)
-ences)
 
 
 ## Summary

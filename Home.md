@@ -6,22 +6,12 @@ variant sources, and methods behind the Polaris variant calls described in the
 
 [TOC]: #
 
-# Tab[TOC]: #
-
 # Table of Contents
 - [Watch this space!](#watch-this-space)
 - [Sequencing panels](#sequencing-panels)
 - [Input sources](#input-sources)
 - [Methods](#methods)
 - [Usage](#usage)
-- [Contact](#contact)
-
-- [Watch this space!](#watch-this-space)
-- [Sequencing panels](#sequencing-panels)
-- [Input sources](#input-sources)
-- [Methods](#methods)
-- [Contact](#contact)
-ge)
 - [Contact](#contact)
 
 

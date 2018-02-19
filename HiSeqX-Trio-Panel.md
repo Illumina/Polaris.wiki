@@ -6,7 +6,6 @@
 - [Sample information](#sample-information)
 - [References](#references)
 
-
 - [Summary](#summary)
 - [Links](#links)
 - [Sample information](#sample-information)

@@ -1,0 +1,18 @@
+# Referenced URLs and BaseSpace entities that need to be kept valid (and therefore checked regularly)
+
+- BSSH project:
+2265263
+
+- GVCF Genotyper appresult:
+analyses/3597597/files/2975973
+
+- Hail appresult:
+analyses/3603600/files/2976974
+
+
+
+# Regular checks less needed:
+
+- Shared project link:
+https://euc1.sh.basespace.illumina.com/s/ec3X5yWG3QEP
+
