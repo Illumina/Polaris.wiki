@@ -4,6 +4,22 @@
 - [Introduction](#introduction)
 - [Getting access to the data in BaseSpace](#getting-access-to-the-data-in-basespace)
 - [Data pipeline](#data-pipeline)
+- HowTos
+ - **Multi-sample VCF**
+   - [How to browse multi-sample VCF data in IGV](How-to-browse-multi-sample-VCF-data-in-IGV)
+   - [How to query multi-sample VCF data with bcftools](How-to-query-multi-sample-VCF-data-with-bcftools)
+   - [How to query multi-sample VCF data with Hail](How-to-query-multi-sample-VCF-data-with-Hail)
+ - **Single-sample BAM**
+    - [How to browse BAM data in IGV](How-to-browse-BAM-data-in-IGV)
+    - [How to query BAM files with samtools](How-to-query-BAM-files-with-samtools)
+ - **Metadata**
+    - [How to query sample metadata](How-to-query-sample-metadata)
+ - **Data access methods**
+   - [How to retrieve S3 URLs](How-to-retrieve-S3-URLs)
+   - [How to interactively access the data with BaseMount](How-to-interactively-access-the-data-with-BaseMount)
+- [Tools and Services](tools-and-services)
+ - [BaseSpace CLI tools](tools-and-services#basespace-cli-tools)
+ - [Hail](tools-and-services#hail)
 
 
 ## Introduction
