@@ -18,8 +18,8 @@
     - [How to retrieve S3 URLs](How-to-retrieve-S3-URLs)
     - [How to interactively access the data with BaseMount](How-to-interactively-access-the-data-with-BaseMount)
 - [Tools and Services](tools-and-services)
- - [BaseSpace CLI tools](tools-and-services#basespace-cli-tools)
- - [Hail](tools-and-services#hail)
+  - [BaseSpace CLI tools](tools-and-services#basespace-cli-tools)
+  - [Hail](tools-and-services#hail)
 
 
 ## Introduction
