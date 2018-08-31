@@ -4,8 +4,7 @@
 - [Small variants](#small-variants)
 - [Breakpoint-resolved structural variant calls](#breakpoint-resolved-structural-variant-calls)
     - [paragraph](#paragraph)
-        - [Breakpoint graph alignment](#breakpoint-graph-alignment)
-        - [SV joint genotyping](#sv-joint-genotyping)
+    - [Depth-based CNV caller](#depth-based-cnv-caller)
 
 
 ## Small variants
