@@ -1,6 +1,6 @@
 # Introduction
 
-The genome VCF from the 150 _Polaris 1 Diversity Panel_ samples have been aggregated by the _GVCF Genotyper_ app into one multi-sample VCF file. 
+The genome VCF from the 150 _Polaris 1 Diversity Cohort_ samples have been aggregated by the _GVCF Genotyper_ app into one multi-sample VCF file. 
 
 This pages explains how to browse this file in the following flavours of IGV:
 - [Desktop IGV via S3 URLs](#desktop-igv-via-s3-urls)

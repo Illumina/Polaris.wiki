@@ -19,17 +19,17 @@ We are setting up an Amazon instance located in the same region as the data for 
  <Open the URL in the browser you usually use to log in to BaseSpace>
  
  # Check that you see the data
- ls "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/"
+ ls "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/"
 ```
 
 # Accessing data via BaseMount
 ```
 # HG01707 FASTQ files
-ls -l "BaseSpace/Projects/Polaris 1 Diversity Panel/Samples/HG01707/Files"
+ls -l "BaseSpace/Projects/Polaris 1 Diversity Cohort/Samples/HG01707/Files"
 
 # HG01707 aligned data and variant calls
-ls -l "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/HG01707/Files"
+ls -l "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/HG01707/Files"
 
 # Multi-sample VCF and metadata
-ls -l "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/GVCF_Genotyper/Files"
+ls -l "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/GVCF_Genotyper/Files"
 ```

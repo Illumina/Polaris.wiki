@@ -21,7 +21,7 @@ The additional advantage of Hail is that you can mix queries on variants and met
 - Query the CSV file with any standard linux tool:
 
 ```
-cd "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/GVCF_Genotyper/Files"
+cd "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/GVCF_Genotyper/Files"
 
 # Find the column number for "Non-synonymous SNVs"
 COLUMN=`sed "s/Non-synonymous SNVs.*/,/" metadata.header.csv | grep -o , | wc -l`

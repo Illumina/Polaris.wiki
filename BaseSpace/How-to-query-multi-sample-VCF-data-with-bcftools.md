@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how to query the _Polaris 1 Diversity Panel_ data using [BCFtools](https://samtools.github.io/bcftools/bcftools.html).
+This page describes how to query the _Polaris 1 Diversity Cohort_ data using [BCFtools](https://samtools.github.io/bcftools/bcftools.html).
 
 Pre-requisite: [Having access to the data in BaseSpace](Polaris-In-BaseSpace#getting-access-to-the-data-in-basespace)
 
@@ -28,14 +28,14 @@ We are setting up an Amazon instance located in the same region as the data for 
  <Open the URL in the browser you usually use to log in to BaseSpace>
  
  # Check that you see the data
- ls "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/"
+ ls "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/"
 ```
 
 You are now ready to run your first bcftools query.
 
 # Running BCFtools
 ```
-cd "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/GVCF_Genotyper/Files"
+cd "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/GVCF_Genotyper/Files"
 
 # Compute statistics on chrom 21 (takes 10 sec)
 bcftools stats -r 21 --thread 2 merged.vcf.gz

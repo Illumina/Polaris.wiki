@@ -1,6 +1,6 @@
 **Welcome to the Polaris wiki!**
 
-The purpose of this wiki is to provide in-depth information about the panels,
+The purpose of this wiki is to provide in-depth information about the cohorts,
 variant sources, and methods behind the Polaris variant calls described in the
 [main repo][0.1].
 
@@ -8,7 +8,7 @@ variant sources, and methods behind the Polaris variant calls described in the
 
 # Table of Contents
 - [Watch this space!](#watch-this-space)
-- [Sequencing panels](#sequencing-panels)
+- [Sequencing cohorts](#sequencing-cohorts)
 - [Input sources](#input-sources)
 - [Methods](#methods)
 - [Usage](#usage)
@@ -18,27 +18,27 @@ variant sources, and methods behind the Polaris variant calls described in the
 ## Watch this space!
 
 Polaris is an ongoing project! We expect to add:
-* More panels
+* More cohorts
 * New input sources for current and novel variant types
 * Novel joint calling methods
 * Expanded validation methods
 
 Watch or star us on github to hear all the latest news on Polaris!
 
-## Sequencing panels
+## Sequencing cohorts
 
 The current sequencing data made available as part of Polaris was processed
-using HiSeqX PCR-Free data from Coriell samples originally part of the HapMap,
-1000 Genomes, and Personal Genomes projects. There are 2 panels available
-currently with unrestricted access, with a third pending:
+using HiSeq<sup>&reg;</sup> X PCR-Free data from Coriell samples originally part of the HapMap,
+1000 Genomes, and Personal Genomes projects. There are currently 3 cohorts
+available with unrestricted access:
 
-* [Diversity Panel][2.1]
-* [PGx Panel][2.2]
-* *[Trio Panel][2.3]* &mdash; pending
+* [Diversity Cohort][2.1]
+* [PGx Cohort][2.2]
+* [Kids Cohort][2.3]
 
-Additionally, there is a restricted access [repeat expansion panel][2.4].
+Additionally, there is a restricted access [repeat expansion cohort][2.4].
 
-**No variant calls are ever reported in Polaris for restricted access panels.**
+**No variant calls are ever reported in Polaris for restricted access cohort.**
 
 Polaris also uses additional publicly available data sequenced by Illumina,
 details of which can be found [here][2.5].
@@ -75,10 +75,10 @@ available.
 Please [open an issue][6.1] to provide feedback or ask questions.
 
 [0.1]: ../tree/master
-[2.1]: HiSeqX-Diversity-Panel
-[2.2]: HiSeqX-PGx-Panel
-[2.3]: HiSeqX-Trio-Panel
-[2.4]: HiSeqX-Repeat-Expansion-Panel
+[2.1]: HiSeqX-Diversity-Cohort
+[2.2]: HiSeqX-PGx-Cohort
+[2.3]: HiSeqX-Kids-Cohort
+[2.4]: HiSeqX-Repeat-Expansion-Cohort
 [2.5]: Sample-Information#related-datasets
 [3.1]: Input-Data-Sources
 [4.1]: Joint-Genotyping-Methods

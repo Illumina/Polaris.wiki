@@ -1,6 +1,6 @@
 # Introduction
 
-The 150 _Polaris 1 Diversity Panel_ BAM files are stored on BSSH S3.
+In this demonstration, we are using the 150 _Polaris 1 Diversity Cohort_ BAM files are stored on BSSH S3.
 
 This pages explains how to browse these files in the following flavours of IGV:
 - [Desktop IGV via S3 URLs](#desktop-igv-via-s3-urls)

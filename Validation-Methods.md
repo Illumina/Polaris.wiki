@@ -20,7 +20,7 @@ before being released. This page contains a summary of those methods.
 
 ## Population validation methods
 
-Population validation methods leverage the various panels sequenced as part of
+Population validation methods leverage the various cohorts sequenced as part of
 Polaris to validate variant calls. These methods assess overall genotyping
 accuracy, but might still be insensitive to occasional miscalls in a handful of
 individuals.
@@ -32,9 +32,9 @@ variants.
 ### Hardy Weinberg equilibrium
 
 Common variants are assessed for [Hardy Weinberg Equilibrium (HWE)][2.1.1] using
-Fischer's exact test<sup>[2](#Wiggington2005)</sup> or a chi-squared test. We
-assume that common variants are not subject to the typical factors expected to
-perturb HWE, including:
+Fischer's exact test<sup>[2](#Wiggington2005)</sup> or a chi-squared test. We assume
+that common variants are not subject to the typical factors expected to perturb
+HWE, including:
 
 * **Selection**: we assume common variants are not under selective pressure.
 * **Genetic drift**: we similarly assume that sufficiently common mutations are
@@ -68,7 +68,7 @@ why loci might be out of HWE. Here is a sample ternary plot:
 ![HWE ternary plot](images/SampleTernaryPlot.png)
 
 In this example, we are representing HWE p-values for approximately 10,000 SV
-deletions assessed in our Polaris diversity panel (actually from our [PG-pop
+deletions assessed in our Polaris Diversity cohort (actually from our [PG-pop
 candidate set][2.1.2.1]). Typically, HWE loci (in blue) are in an arc through
 the center of the plot. Loci out of HWE, in red, can have different meanings.
 
@@ -79,7 +79,7 @@ alternate allele!
 
 On the lower part of the plot (below the blue arc) are samples with fewer
 heterozygotes than expected. At the very lower right are loci which are
-primarily homref &mdash; these might be loci where either our Polaris panels are
+primarily homref &mdash; these might be loci where either our Polaris cohorts are
 underpowered to assess HWE due to low minor allele frequencies, or might have
 population structure that would require a less diverse population for proper HWE
 assessment.

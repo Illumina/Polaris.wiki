@@ -41,7 +41,7 @@ candidates.
 #### Pop-Manta
 
 Population calls identified by [Manta][2.1.2]<sup>[2](#Chen2016)</sup> that were
-re-identified in a Polaris panel.
+re-identified in a Polaris cohort.
 
 ### Public SV / CNV inputs
 

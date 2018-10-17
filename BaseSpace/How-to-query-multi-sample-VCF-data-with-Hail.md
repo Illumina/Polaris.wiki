@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how to query the _Polaris 1 Diversity Panel_ data using [Hail](https://hail.is/).
+This page describes how to query the _Polaris 1 Diversity Cohort_ data using [Hail](https://hail.is/).
 
 Pre-requisite: [Having access to the data in BaseSpace](Polaris-In-BaseSpace#getting-access-to-the-data-in-basespace)
 
@@ -29,12 +29,12 @@ We are setting up an Amazon instance located in the same region as the data for 
  <Open the URL in the browser you usually use to log in to BaseSpace>
  
  # Check that you see the data
- bs list datasets --project-name "Polaris 1 Diversity Panel"
+ bs list datasets --project-name "Polaris 1 Diversity Cohort"
 ```
 
 - Copy the hail.vds directory locally (it should take about 5 minutes)
 ```
- bscp "config://~default/Projects/Polaris 1 Diversity Panel/AppResult/Hail_ingest__CLI_launch_on_Friday,_08-Dec-17_16_31_09_GMT_" /tmp
+ bscp "config://~default/Projects/Polaris 1 Diversity Cohort/AppResult/Hail_ingest" /tmp
 
  # Recreate an empty file that bscp forgets to copy (until we fix that bug)
  touch /tmp/hail.vds/rdd.parquet/_SUCCESS

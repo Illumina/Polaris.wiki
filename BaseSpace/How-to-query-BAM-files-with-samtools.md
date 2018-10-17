@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how to query the BaseSpace BAM files from _Polaris 1 Diversity Panel_ using [Samtools](http://www.htslib.org/) without having to download them entirely.
+This page describes how to query the BaseSpace BAM files from _Polaris 1 Diversity Cohort_ using [Samtools](http://www.htslib.org/) without having to download them entirely.
 
 Pre-requisite: [Having access to the data in BaseSpace](Polaris-In-BaseSpace#getting-access-to-the-data-in-basespace)
 
@@ -25,7 +25,7 @@ We are setting up an Amazon instance located in the same region as the data for 
  <Open the URL in the browser you usually use to log in to BaseSpace>
  
  # Check that you see the data
- ls "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/"
+ ls "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/"
 ```
 
 You are now ready to run your first samtools query.
@@ -33,7 +33,7 @@ You are now ready to run your first samtools query.
 # Running Samtools
 ```
 # Let's choose sample HG01707
-cd "BaseSpace/Projects/Polaris 1 Diversity Panel/AppResults/HG01707/Files"
+cd "BaseSpace/Projects/Polaris 1 Diversity Cohort/AppResults/HG01707/Files"
 
 # Fetch BAM headers
 samtools view -H HG01707_S1.bam
