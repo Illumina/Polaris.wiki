@@ -78,7 +78,7 @@ BaseSpace (pending)
 |  HG01763  |  IBS046   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304595),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01763) | [1](#Phase3) |
 |  HG01772  |  IBS049   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304565),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01772) | [1](#Phase3) |
 
-* Multiple sources have suggested that this individual is an XXY male with Klinefelter syndrome 
+\* Multiple sources have suggested that this individual is an XXY male with Klinefelter syndrome 
 
 ## References
 
