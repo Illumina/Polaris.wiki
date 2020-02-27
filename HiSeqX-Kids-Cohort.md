@@ -71,12 +71,14 @@ BaseSpace (pending)
 |  HG01627  |  IBS016   |  M  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304582),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01627) | [1](#Phase3) |
 |  HG01622  |  IBS017   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304586),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01622) | [1](#Phase3) |
 |  HG01621  |  IBS018   |  M  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304562),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01621) | [1](#Phase3) |
-|  HG01683  |  IBS030   |  M  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304597),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01683) | [1](#Phase3) |
+|  HG01683  |  IBS030   |  M*  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304597),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01683) | [1](#Phase3) |
 |  HG01687  |  IBS031   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304598),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01687) | [1](#Phase3) |
 |  HG01706  |  IBS038   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304584),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01706) | [1](#Phase3) |
 |  HG01755  |  IBS044   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304564),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01755) | [1](#Phase3) |
 |  HG01763  |  IBS046   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304595),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01763) | [1](#Phase3) |
 |  HG01772  |  IBS049   |  F  |    IBS     |       EUR       |   NHGRI    | [ENA](https://www.ebi.ac.uk/ena/data/view/ERR2304565),[Coriell](https://catalog.coriell.org/0/Sections/Search/Sample_Detail.aspx?Ref=HG01772) | [1](#Phase3) |
+
+* Multiple sources have suggested that this individual is an XXY male with Klinefelter syndrome 
 
 ## References
 
